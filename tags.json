@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "contrailz",
+  "kind": "effect",
+  "style": "granular",
+  "family": "Synth",
+  "tags": [
+    "freeze",
+    "glitch",
+    "sampler",
+    "looper",
+    "delay",
+    "pedal-style",
+    "circuit-bent"
+  ],
+  "clap": [
+    "audio-effect",
+    "sampler",
+    "stereo"
+  ],
+  "vst3": "Fx|Modulation"
+}

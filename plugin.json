@@ -1,0 +1,47 @@
+{
+  "name": "Contrailz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Ctrz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "CONTRAILZ",
+  "knobs": [
+    {
+      "parameter": 6,
+      "label": "Dimensn"
+    },
+    {
+      "parameter": 2,
+      "label": "Env Time"
+    },
+    {
+      "parameter": 5,
+      "label": "Dry"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 7,
+      "label": "Voice"
+    },
+    {
+      "parameter": 1,
+      "label": "Env Shpe"
+    },
+    {
+      "parameter": 4,
+      "label": "Drive"
+    }
+  ],
+  "file32": "VST/contrailz-arm32.so",
+  "file64": "VST/contrailz-arm64.so",
+  "description": "Resynthesizer pedal: holds, blurs, stutters and swells the notes you play, in two channels",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}
